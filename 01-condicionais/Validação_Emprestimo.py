@@ -19,9 +19,9 @@ else:
 tempo = int(input('Digite quantas parcelas? '))
 if tempo <= 0: # A quantidade de parcelas não pode ser menor ou igual a 0
     print('Quantidade de parcelas invalida')
+   exit()
 else:
     print('Quantidade de parcelas registrada')
-   exit()
 
 renda = float(input('Digite o valor da sua renda? '))
 if renda <= 0: # O valor da renda não pode ser menor ou igual a 0
