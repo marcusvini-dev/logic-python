@@ -1,4 +1,4 @@
-# Sistema de Aprovação de Emprestimo | Autor: Marcus Vinícius
+#  Projeto: Sistema de Aprovação de Emprestimo | Autor: Marcus Vinícius
 #Aprovação de empréstimo
 idade = int(input("Qual a sua idade: "))
 if idade < 18 or idade > 75:
