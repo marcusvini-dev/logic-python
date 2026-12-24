@@ -1,4 +1,4 @@
-#Validação de senha
+# Sistema de Validção de senha | Autor: Marcus Vinícius
 
 senha_pedida = int(input('Qual a sua senha? '))
 senha_correta = 1234 #senha para liberar acesso
