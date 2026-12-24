@@ -1,4 +1,4 @@
-# Sistema de Câmbio e Conversão de Moedas | Autor: Marcus Vinícius
+# Projeto: Sistema de Câmbio e Conversão de Moedas | Autor: Marcus Vinícius
 #todas as cotações são fictícias.
 moeda = (input("Qual o tipo de moeda você quer fazer oo câmbio Dolar / Euro / Libra / Real? "))
 quantidade = float(input("Qual a quantidade? "))
